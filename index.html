@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho2</title>
+</head>
+<body>
+    <h1 > Pesquisa de Planos Futuros</h1>
+    <h2> Profissional e Acadêmicos</h2>
+    <img src="logo unicesumar.png" alt="Unicesumar" width="200">
+    <h3> Olá, me chamo Andre e vou auxilliar você a encontrar cursos e vagas de emprego na área desejada, com apenas alguns cliques.</h3>
+    <div class="1">
+    > 
+        <head> Dados Cadastrais</head>
+        <form>
+<ul>
+            <li>
+                <label for="nome">Nome:</label>
+              
+                <input type="text" id="nome-completo" name="nome completo" required> 
+            
+            </li>
+            
+            <li>
+            
+                <label for="idade">Idade:</label>
+               
+                <input type="date" id="idade" name="idade" required>
+            </li>
+            
+            <li>
+                <label for="email" >E-mail:</label>
+               
+                <input type="email" id="email" name="email" required>
+            
+            </l i>
+        </form>
+    </div>
+<div class="2"> 
+    <head> Área de Interesse Acadêmico</head>
+    <form>
+        <ul>
+            <li>
+                <form>
+                <label for="genero">Esta fazendo ou já Concluiu Algum Curso Superior?:</label>
+          <input type="radio" id="sim" name="genero" value="sim"> sim
+          <input type="radio" id="não" name="genero" value="não"> não <br><br>
+                
+          <label for="curso" >Qual curso você está fazendo ou já concluiu?:</label> 
+          
+          <li>
+          <input type="text" id="curso" name="curso" required> 
+          </li>
+        </form>
+
+
+    </li>
+           
+            <li>
+               
+                <label for="area">Área de interesse:</label>
+                <select id="area" name="area" required>
+                    <option value="">Selecione uma área</option>
+                    <option value="tecnologia">Tecnologia</option>
+                    <option value="saude">Saúde</option>
+                    <option value="educacao">Educação</option>
+                    <option value="engenharia">Engenharia</option>
+                    <option value="administracao">Administração</option>
+                </select>
+            </li>
+            </ul>
+    </form>
+<table>
+    <tr>
+        <th>Curso</th>
+        <th>Instituição</th>
+        <th>Duração</th>
+    </tr>
+    <tr>
+        <td>Engenharia de Software</td>
+        <td> Unicesumar</td>
+        <td>4 anos</td>
+    </tr>
+    <tr>
+        <td>Biomedicina</td>
+        <td> Unicesumar</td>
+        <td>4 anos</td>
+    </tr>
+    <tr>
+        <td>Administração</td>
+        <td>Unicesumar</td>
+        <td>4 anos</td>
+    </tr>
+    <tr>
+        <td>Engenharia Civil</td>
+        <td>Unicesumar</td>
+        <td>5 anos</td>
+    </tr>
+    <tr>
+        <td>Educação Física</td>
+        <td>Unicesumar</td>
+        <td>4 anos</td>
+    </tr>
+</table>
+   
+    <form>
+        <ul>
+        <li>
+            <label for=" interesse">Tem interesse em receber informações sobre cursos e vagas de emprego na área desejada? Caso sim Digite seu email logo abaixo:</label>
+            </li>
+            <li>
+            <input type="email" id="interesse" name="interesse" required>
+             <button type="submit">Enviar</button>   
+        </li>   
+        </ul>    
+        </form>
+        <a href="https://www.unicesumar.edu.br/" target="_blank">Clique aqui para acessar o site da Unicesumar e obter mais informações</a>
+    </div>
+<div class="3">
+    <head> Área de Interesse Profissional</head>
+    <form>
+        <ul>
+            <li>
+                <label for="profissao">Qual profissão você deseja seguir?</label>
+                <input type="text" id="profissao" name="profissao" required>
+            </li>
+            <li>
+                <label for="experiencia">Você possui experiência na área desejada?</label>
+                <input type="radio" id="sim" name="experiencia" value="sim"> sim
+                <input type="radio" id="não" name="experiencia" value="não"> não
+            </li>
+            <li>
+                <label for="localizacao">Em qual cidade você deseja trabalhar?</label>
+                <input type="text" id="localizacao" name="localizacao" required>
+            </li>
+            <li>
+                <label for="telefone para contato" >Telefone para contato:</label>
+                <input type="tel" id="telefone" name="telefone" required>
+                <button type="submit">Enviar</button>
+            </li>
+        </ul>
+    </form>
+</body>
+</html>
